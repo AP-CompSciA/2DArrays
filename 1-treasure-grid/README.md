@@ -25,3 +25,8 @@ Levels follow creation and access from CSAwesome 4.11. No loops are needed.
 | 5 | Row and column lengths |
 | 6 | Lengths as indexes |
 | 7 | Get and set together (swap) |
+
+## Teacher notes
+- Most tests use random values and several shapes, so results differ slightly between runs.
+- Progress is saved in the browser. Clear site data to reset it.
+- The 5-second limit stops runaway code. It is not a security sandbox, so each student should use their own Codespace.

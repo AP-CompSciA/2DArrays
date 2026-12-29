@@ -27,3 +27,7 @@ Edit `Levels.java`, save, and click **Check my work**. Every job is open.
 | 7 | Duplicates |
 | 8 | Reverse a row |
 | 9 | Rotate a row |
+
+## Teacher notes
+- Tests mix hand-picked edge cases with random fields.
+- The 5-second limit is not a security sandbox, so each student should use their own Codespace.

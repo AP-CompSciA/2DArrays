@@ -25,3 +25,8 @@ Edit `Levels.java`, save, and click **Run diagnostics**. Every mission is open.
 | 5 | Traverse and count |
 | 6 | Using the indexes |
 | 7 | 2D arrays of objects |
+
+## Teacher notes
+- Mission 4 suggests enhanced for loops but accepts any correct loops.
+- The scan animation on passed tests shows the mission's order. It does not trace student code.
+- The 5-second limit is not a security sandbox, so each student should use their own Codespace.
